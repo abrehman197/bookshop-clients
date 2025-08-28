@@ -1,0 +1,38 @@
+{
+  "books": [
+    {
+      "isbn": "1111",
+      "title": "Harry Potter",
+      "author": "J.K. Rowling",
+      "review": "Amazing book!",
+      "id": "2bed"
+    },
+    {
+      "isbn": "2222",
+      "title": "Game of Thrones",
+      "author": "George R.R. Martin",
+      "review": "Epic fantasy",
+      "id": "e3eb"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "testuser",
+      "password": "testpass"
+    },
+    {
+      "id": "cdb9",
+      "username": "testuser2",
+      "password": "testpass2"
+    }
+  ],
+  "reviews": [
+    {
+      "isbn": "1111",
+      "username": "testuser",
+      "review": "Loved it!",
+      "id": "be23"
+    }
+  ]
+}
